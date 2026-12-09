@@ -1,0 +1,6 @@
+{
+  "name": "Hibir Travel ERP",
+  "description": "Full-stack MERN Tour and Travel Enterprise Resource Planning platform for Hibir Ethiopia Tours covering CRM, packages, flights, hotels, fleet, tour operations, finance, HRM, reporting, and agency extensions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

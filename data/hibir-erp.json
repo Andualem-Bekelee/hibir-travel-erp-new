@@ -1,0 +1,2052 @@
+{
+  "customers": [
+    {
+      "id": "cust-1",
+      "fullName": "Dr. Elena Rostova",
+      "email": "e.rostova@zurichheritage.ch",
+      "phone": "+41 44 580 2214",
+      "nationality": "Switzerland",
+      "passportNumber": "CH9948210",
+      "customerType": "Group",
+      "leadSource": "Website",
+      "leadStatus": "Won",
+      "opportunityTitle": "Northern Historic Route & Lalibela (8 Pax)",
+      "opportunityValue": 18400,
+      "probability": 100,
+      "followUpDate": "2026-12-04",
+      "assignedAgent": "Dawit Bekele",
+      "notes": "Requires German-speaking certified historian guide and private Land Cruisers.",
+      "communications": [
+        {
+          "id": "comm-1",
+          "date": "2026-11-24 14:20",
+          "channel": "Email",
+          "summary": "Sent revised 9-day Lalibela & Simien Mountains itinerary with Skylight Hotel rates.",
+          "author": "Dawit Bekele"
+        },
+        {
+          "id": "comm-2",
+          "date": "2026-11-28 09:45",
+          "channel": "WhatsApp",
+          "summary": "Confirmed final 8-passenger passport copies and dietary preferences.",
+          "author": "Dawit Bekele"
+        }
+      ],
+      "createdAt": "2026-11-18"
+    },
+    {
+      "id": "cust-2",
+      "fullName": "Samuel Tadesse",
+      "email": "samuel.t@abyssiniatech.et",
+      "phone": "+251 911 248 910",
+      "nationality": "Ethiopia",
+      "passportNumber": "ET4419082",
+      "customerType": "Corporate",
+      "leadSource": "Corporate",
+      "leadStatus": "Proposal Sent",
+      "opportunityTitle": "Executive Retreat — Dubai & Desert Safari (12 Staff)",
+      "opportunityValue": 22800,
+      "probability": 75,
+      "followUpDate": "2026-12-02",
+      "assignedAgent": "Tigist Haile",
+      "notes": "Annual leadership incentive trip. Requesting Ethiopian Airlines Business upgrades.",
+      "communications": [
+        {
+          "id": "comm-3",
+          "date": "2026-11-27 11:10",
+          "channel": "In-Person",
+          "summary": "Met at Bole HQ to review UAE visa timelines and hotel room block options.",
+          "author": "Tigist Haile"
+        }
+      ],
+      "createdAt": "2026-11-21"
+    },
+    {
+      "id": "cust-3",
+      "fullName": "Marcus Vance",
+      "email": "mvance@expeditionatlas.uk",
+      "phone": "+44 20 7946 0812",
+      "nationality": "United Kingdom",
+      "passportNumber": "UK7721904",
+      "customerType": "Individual",
+      "leadSource": "Referral",
+      "leadStatus": "Qualified",
+      "opportunityTitle": "Danakil Depression & Erta Ale Photography Expedition",
+      "opportunityValue": 4950,
+      "probability": 65,
+      "followUpDate": "2026-12-03",
+      "assignedAgent": "Dawit Bekele",
+      "notes": "Solo photographer joining December convoy; needs extra camera gear weight allowance.",
+      "communications": [
+        {
+          "id": "comm-4",
+          "date": "2026-11-29 16:05",
+          "channel": "Call",
+          "summary": "Discussed domestic flight Semera connection and camp logistics.",
+          "author": "Dawit Bekele"
+        }
+      ],
+      "createdAt": "2026-11-25"
+    },
+    {
+      "id": "cust-4",
+      "fullName": "Hana Mekonnen",
+      "email": "hana.m@kigaliinvestors.rw",
+      "phone": "+250 788 319 402",
+      "nationality": "Rwanda",
+      "passportNumber": "RW3091842",
+      "customerType": "Individual",
+      "leadSource": "Agency Partner",
+      "leadStatus": "Lost",
+      "opportunityTitle": "Bale Mountains & Omo Valley Cultural Circuit",
+      "opportunityValue": 3600,
+      "probability": 0,
+      "followUpDate": "2026-12-05",
+      "assignedAgent": "Selamawit Girma",
+      "notes": "Interested in eco-lodges around Dinsho and Bale Mountain National Park.",
+      "communications": [],
+      "createdAt": "2026-11-29"
+    }
+  ],
+  "packages": [
+    {
+      "id": "pkg-1",
+      "code": "ET-NHR-09",
+      "name": "Northern Historic Circuit: Lalibela, Gondar & Simien",
+      "category": "Domestic",
+      "tourType": "Group",
+      "durationDays": 9,
+      "destinations": [
+        "Addis Ababa",
+        "Bahir Dar",
+        "Gondar",
+        "Simien Mountains",
+        "Lalibela"
+      ],
+      "priceUsd": 2300,
+      "groupDiscountPct": 10,
+      "maxGroupSize": 14,
+      "active": true,
+      "highlights": "UNESCO rock-hewn churches, Lake Tana monasteries, and highland trekking.",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrival in Addis Ababa & City Orientation",
+          "destination": "Addis Ababa",
+          "activities": "Bole Airport pickup, National Museum, Entoto viewpoint",
+          "meals": "Dinner"
+        },
+        {
+          "day": 2,
+          "title": "Lake Tana & Blue Nile Falls",
+          "destination": "Bahir Dar",
+          "activities": "Morning flight, boat cruise to Ura Kidane Mihret",
+          "meals": "Breakfast, Lunch, Dinner"
+        },
+        {
+          "day": 3,
+          "title": "Royal Enclosure of Fasil Ghebbi",
+          "destination": "Gondar",
+          "activities": "Drive to Gondar, castles & Debre Berhan Selassie church",
+          "meals": "Breakfast, Lunch, Dinner"
+        },
+        {
+          "day": 4,
+          "title": "Simien Escarpment & Gelada Baboons",
+          "destination": "Simien Mountains",
+          "activities": "Sankaber ridge trek and highland wildlife viewing",
+          "meals": "Breakfast, Lunch, Dinner"
+        },
+        {
+          "day": 5,
+          "title": "Lalibela Rock-Hewn Churches",
+          "destination": "Lalibela",
+          "activities": "Flight to Lalibela, Northwestern cluster including Bete Giyorgis",
+          "meals": "Breakfast, Lunch, Dinner"
+        }
+      ]
+    },
+    {
+      "id": "pkg-2",
+      "code": "ET-DNK-05",
+      "name": "Danakil Depression & Erta Ale Expedition",
+      "category": "Domestic",
+      "tourType": "Group",
+      "durationDays": 5,
+      "destinations": [
+        "Semera",
+        "Lake Afdera",
+        "Erta Ale",
+        "Dallol"
+      ],
+      "priceUsd": 1650,
+      "groupDiscountPct": 8,
+      "maxGroupSize": 12,
+      "active": true,
+      "highlights": "Active lava lake hike, Dallol hydrothermal salt flats, 4x4 desert convoy.",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Addis to Semera & Afdera Salt Lake",
+          "destination": "Lake Afdera",
+          "activities": "Morning ET flight, 4x4 transfer to Afdera hot springs",
+          "meals": "Lunch, Dinner"
+        },
+        {
+          "day": 2,
+          "title": "Erta Ale Caldera Night Trek",
+          "destination": "Erta Ale",
+          "activities": "Dusk ascent to crater rim with armed Afar scouts",
+          "meals": "Breakfast, Lunch, Dinner"
+        },
+        {
+          "day": 3,
+          "title": "Dallol Sulfur Springs & Salt Canyons",
+          "destination": "Dallol",
+          "activities": "Sunrise crater walk, drive to Ahmed Ela & Dallol formations",
+          "meals": "Breakfast, Lunch, Dinner"
+        }
+      ]
+    },
+    {
+      "id": "pkg-3",
+      "code": "INT-DXB-06",
+      "name": "Dubai Executive & Desert Heritage Escape",
+      "category": "International",
+      "tourType": "Group",
+      "durationDays": 6,
+      "destinations": [
+        "Addis Ababa",
+        "Dubai",
+        "Abu Dhabi"
+      ],
+      "priceUsd": 1900,
+      "groupDiscountPct": 12,
+      "maxGroupSize": 20,
+      "active": true,
+      "highlights": "5-star Downtown stay, Desert Conservation safari, Louvre Abu Dhabi day tour.",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Departure & Dubai Creek Dhow Dinner",
+          "destination": "Dubai",
+          "activities": "ET600 flight, check-in, evening Marina cruise",
+          "meals": "Dinner"
+        },
+        {
+          "day": 2,
+          "title": "Old Dubai & Burj Khalifa Observatory",
+          "destination": "Dubai",
+          "activities": "Al Fahidi historic district, gold souk, Burj Khalifa",
+          "meals": "Breakfast, Lunch"
+        },
+        {
+          "day": 3,
+          "title": "Abu Dhabi Grand Mosque & Louvre",
+          "destination": "Abu Dhabi",
+          "activities": "Full-day coastal transfer and guided architectural tour",
+          "meals": "Breakfast, Lunch"
+        }
+      ]
+    },
+    {
+      "id": "pkg-4",
+      "code": "INT-IST-07",
+      "name": "Istanbul & Cappadocia Cultural Discovery",
+      "category": "International",
+      "tourType": "Individual",
+      "durationDays": 7,
+      "destinations": [
+        "Istanbul",
+        "Cappadocia"
+      ],
+      "priceUsd": 2450,
+      "groupDiscountPct": 5,
+      "maxGroupSize": 8,
+      "active": true,
+      "highlights": "Bosphorus private cruise, Hagia Sophia, sunrise hot-air balloon flight.",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Bosphorus Arrival & Sultanahmet",
+          "destination": "Istanbul",
+          "activities": "Airport transfer, boutique hotel check-in, spice bazaar",
+          "meals": "Dinner"
+        },
+        {
+          "day": 2,
+          "title": "Topkapi Palace & Grand Bazaar",
+          "destination": "Istanbul",
+          "activities": "Guided Ottoman heritage walk",
+          "meals": "Breakfast, Lunch"
+        }
+      ]
+    },
+    {
+      "id": "pkg-5",
+      "code": "ET-BLE-06",
+      "name": "Bale Mountains & Rift Valley Wildlife Safari",
+      "category": "Domestic",
+      "tourType": "Group",
+      "durationDays": 6,
+      "destinations": [
+        "Addis Ababa",
+        "Lake Ziway",
+        "Dinsho",
+        "Sanetti Plateau",
+        "Harenna Forest"
+      ],
+      "priceUsd": 1050,
+      "groupDiscountPct": 8,
+      "maxGroupSize": 10,
+      "active": true,
+      "highlights": "Endemic Ethiopian wolf tracking, Sanetti alpine plateau, and Harenna cloud forest eco-lodge stay.",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Rift Valley Lakes & Birding",
+          "destination": "Lake Ziway",
+          "activities": "Scenic drive south, hippo and waterbird boat excursion at Ziway",
+          "meals": "Lunch, Dinner"
+        },
+        {
+          "day": 2,
+          "title": "Dinsho Headquarters & Mountain Nyala",
+          "destination": "Dinsho",
+          "activities": "Afternoon woodland walk spotting Menelik bushbuck and Mountain Nyala",
+          "meals": "Breakfast, Lunch, Dinner"
+        },
+        {
+          "day": 3,
+          "title": "Sanetti Plateau & Ethiopian Wolf Trail",
+          "destination": "Sanetti Plateau",
+          "activities": "High-altitude 4x4 crossing above 4,000m and Tullu Dimtu summit",
+          "meals": "Breakfast, Lunch, Dinner"
+        },
+        {
+          "day": 4,
+          "title": "Harenna Cloud Forest Exploration",
+          "destination": "Harenna Forest",
+          "activities": "Guided canopy walk, wild forest coffee ceremony, waterfall trail",
+          "meals": "Breakfast, Lunch, Dinner"
+        }
+      ]
+    },
+    {
+      "id": "pkg-6",
+      "code": "ET-BJR-04",
+      "name": "Lake Tana Monasteries & Blue Nile Falls Escape",
+      "category": "Domestic",
+      "tourType": "Individual",
+      "durationDays": 4,
+      "destinations": [
+        "Addis Ababa",
+        "Bahir Dar",
+        "Lake Tana",
+        "Blue Nile Falls"
+      ],
+      "priceUsd": 620,
+      "groupDiscountPct": 6,
+      "maxGroupSize": 12,
+      "active": true,
+      "highlights": "Private Lake Tana boat charter, 14th-century island frescoes, and Tis Issat waterfalls hike.",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrival in Bahir Dar & Sunset Promenade",
+          "destination": "Bahir Dar",
+          "activities": "Flight from Addis Ababa, lakeside Kuriftu check-in and Bezawit Hill viewpoint",
+          "meals": "Dinner"
+        },
+        {
+          "day": 2,
+          "title": "Zege Peninsula & Ura Kidane Mihret",
+          "destination": "Lake Tana",
+          "activities": "Private boat cruise to ancient painted monasteries and coffee forests",
+          "meals": "Breakfast, Lunch, Dinner"
+        },
+        {
+          "day": 3,
+          "title": "Blue Nile Falls (Tis Issat) & Local Market",
+          "destination": "Blue Nile Falls",
+          "activities": "Morning hike to the roaring falls and 17th-century Portuguese stone bridge",
+          "meals": "Breakfast, Lunch, Dinner"
+        },
+        {
+          "day": 4,
+          "title": "Morning Lakeside Leisure & Return",
+          "destination": "Addis Ababa",
+          "activities": "Breakfast on the lake terrace and return flight to Bole International Airport",
+          "meals": "Breakfast"
+        }
+      ]
+    }
+  ],
+  "flights": [
+    {
+      "id": "flt-1",
+      "pnr": "ET8K4M",
+      "ticketNumber": "071-2490184721",
+      "passengerName": "Dr. Elena Rostova",
+      "passportNumber": "CH9948210",
+      "airline": "Ethiopian Airlines",
+      "flightNumber": "ET 120",
+      "origin": "ADD (Addis Ababa)",
+      "destination": "LLI (Lalibela)",
+      "departureDate": "2026-12-08 07:30",
+      "arrivalDate": "2026-12-08 08:45",
+      "cabinClass": "Economy",
+      "fareUsd": 245,
+      "status": "Ticketed",
+      "issuedDate": "2026-11-25",
+      "refundAmountUsd": 0
+    },
+    {
+      "id": "flt-2",
+      "pnr": "ET3P9W",
+      "ticketNumber": "071-2490184990",
+      "passengerName": "Samuel Tadesse",
+      "passportNumber": "ET4419082",
+      "airline": "Ethiopian Airlines",
+      "flightNumber": "ET 600",
+      "origin": "ADD (Addis Ababa)",
+      "destination": "DXB (Dubai)",
+      "departureDate": "2026-12-14 22:15",
+      "arrivalDate": "2026-12-15 03:45",
+      "cabinClass": "Business",
+      "fareUsd": 1180,
+      "status": "Reserved",
+      "issuedDate": "2026-11-28",
+      "refundAmountUsd": 0
+    },
+    {
+      "id": "flt-3",
+      "pnr": "TK7R2Q",
+      "ticketNumber": "235-8812039411",
+      "passengerName": "Marcus Vance",
+      "passportNumber": "UK7721904",
+      "airline": "Turkish Airlines",
+      "flightNumber": "TK 677",
+      "origin": "LHR (London)",
+      "destination": "ADD (Addis Ababa)",
+      "departureDate": "2026-12-06 18:10",
+      "arrivalDate": "2026-12-07 05:25",
+      "cabinClass": "Economy",
+      "fareUsd": 790,
+      "status": "Ticketed",
+      "issuedDate": "2026-11-22",
+      "refundAmountUsd": 0
+    },
+    {
+      "id": "flt-4",
+      "pnr": "ET1Z6N",
+      "ticketNumber": "071-2490181104",
+      "passengerName": "Claire Moreau",
+      "passportNumber": "FR5512903",
+      "airline": "Ethiopian Airlines",
+      "flightNumber": "ET 142",
+      "origin": "ADD (Addis Ababa)",
+      "destination": "GDQ (Gondar)",
+      "departureDate": "2026-11-29 09:00",
+      "arrivalDate": "2026-11-29 10:15",
+      "cabinClass": "Economy",
+      "fareUsd": 215,
+      "status": "Refunded",
+      "issuedDate": "2026-11-12",
+      "refundAmountUsd": 190,
+      "cancellationReason": "Passenger rescheduled trip to January 2027"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "htl-1",
+      "name": "Ethiopian Skylight Hotel",
+      "city": "Addis Ababa",
+      "country": "Ethiopia",
+      "stars": 5,
+      "totalRooms": 42,
+      "availableRooms": 14,
+      "standardRateUsd": 210,
+      "contactPhone": "+251 116 818 181",
+      "contactEmail": "reservations@ethiopianskylighthotel.com"
+    },
+    {
+      "id": "htl-2",
+      "name": "Mezena Resort & Spa",
+      "city": "Lalibela",
+      "country": "Ethiopia",
+      "stars": 4,
+      "totalRooms": 28,
+      "availableRooms": 9,
+      "standardRateUsd": 155,
+      "contactPhone": "+251 333 360 440",
+      "contactEmail": "bookings@mezenaresort.com"
+    },
+    {
+      "id": "htl-3",
+      "name": "Kuriftu Resort & Spa",
+      "city": "Bahir Dar",
+      "country": "Ethiopia",
+      "stars": 4,
+      "totalRooms": 24,
+      "availableRooms": 11,
+      "standardRateUsd": 175,
+      "contactPhone": "+251 582 266 511",
+      "contactEmail": "bahirdar@kurifturesorts.com"
+    },
+    {
+      "id": "htl-4",
+      "name": "JW Marriott Marquis",
+      "city": "Dubai",
+      "country": "UAE",
+      "stars": 5,
+      "totalRooms": 30,
+      "availableRooms": 18,
+      "standardRateUsd": 290,
+      "contactPhone": "+971 4 414 0000",
+      "contactEmail": "groups.dxb@marriott.com"
+    },
+    {
+      "id": "htl-5",
+      "name": "Kuriftu Resort & Spa Bishoftu",
+      "city": "Bishoftu",
+      "country": "Ethiopia",
+      "stars": 5,
+      "totalRooms": 36,
+      "availableRooms": 12,
+      "standardRateUsd": 185,
+      "contactPhone": "+251 114 330 220",
+      "contactEmail": "bishoftu@kurifturesorts.com"
+    },
+    {
+      "id": "htl-6",
+      "name": "Bale Mountain Lodge",
+      "city": "Dinsho (Bale Mountains)",
+      "country": "Ethiopia",
+      "stars": 4,
+      "totalRooms": 14,
+      "availableRooms": 6,
+      "standardRateUsd": 215,
+      "contactPhone": "+251 911 228 490",
+      "contactEmail": "stay@balemountainlodge.com"
+    }
+  ],
+  "hotelReservations": [
+    {
+      "id": "hres-1",
+      "reservationCode": "HR-2026-401",
+      "hotelId": "htl-1",
+      "hotelName": "Ethiopian Skylight Hotel",
+      "guestName": "Zurich Heritage Group (8 Pax)",
+      "roomType": "Deluxe",
+      "roomsCount": 4,
+      "checkInDate": "2026-12-04",
+      "checkOutDate": "2026-12-06",
+      "nights": 2,
+      "nightlyRateUsd": 210,
+      "totalUsd": 1680,
+      "paidUsd": 1680,
+      "checkStatus": "Confirmed",
+      "paymentStatus": "Paid"
+    },
+    {
+      "id": "hres-2",
+      "reservationCode": "HR-2026-402",
+      "hotelId": "htl-2",
+      "hotelName": "Mezena Resort & Spa",
+      "guestName": "Zurich Heritage Group (8 Pax)",
+      "roomType": "Standard",
+      "roomsCount": 4,
+      "checkInDate": "2026-12-08",
+      "checkOutDate": "2026-12-11",
+      "nights": 3,
+      "nightlyRateUsd": 155,
+      "totalUsd": 1860,
+      "paidUsd": 930,
+      "checkStatus": "Confirmed",
+      "paymentStatus": "Partial"
+    },
+    {
+      "id": "hres-3",
+      "reservationCode": "HR-2026-403",
+      "hotelId": "htl-3",
+      "hotelName": "Kuriftu Resort & Spa",
+      "guestName": "Marcus Vance",
+      "roomType": "Suite",
+      "roomsCount": 1,
+      "checkInDate": "2026-11-29",
+      "checkOutDate": "2026-12-02",
+      "nights": 3,
+      "nightlyRateUsd": 175,
+      "totalUsd": 525,
+      "paidUsd": 525,
+      "checkStatus": "Checked In",
+      "paymentStatus": "Paid"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "veh-1",
+      "plateNumber": "ET-3-B49201",
+      "model": "Toyota Land Cruiser V8 (2023)",
+      "vehicleType": "4x4 Land Cruiser",
+      "capacity": 6,
+      "driverName": "Yonas Alemu",
+      "driverPhone": "+251 911 604 320",
+      "driverLicense": "AA-DL-88412",
+      "assignedTour": "Northern Historic Circuit (OP-2026-11)",
+      "status": "On Trip",
+      "odometerKm": 48210,
+      "nextServiceKm": 50000
+    },
+    {
+      "id": "veh-2",
+      "plateNumber": "ET-3-B51884",
+      "model": "Toyota Land Cruiser Hardtop",
+      "vehicleType": "4x4 Land Cruiser",
+      "capacity": 6,
+      "driverName": "Abebe Kebede",
+      "driverPhone": "+251 912 339 011",
+      "driverLicense": "AA-DL-72904",
+      "assignedTour": "Danakil Expedition (OP-2026-12)",
+      "status": "Available",
+      "odometerKm": 63400,
+      "nextServiceKm": 65000
+    },
+    {
+      "id": "veh-3",
+      "plateNumber": "ET-3-A90312",
+      "model": "Toyota Coaster 28-Seater",
+      "vehicleType": "Coaster Bus",
+      "capacity": 26,
+      "driverName": "Bereket Tesfaye",
+      "driverPhone": "+251 913 882 145",
+      "driverLicense": "AA-DL-64109",
+      "assignedTour": "Addis City & Entoto Transfers",
+      "status": "Available",
+      "odometerKm": 91200,
+      "nextServiceKm": 92000
+    },
+    {
+      "id": "veh-4",
+      "plateNumber": "ET-3-C11820",
+      "model": "Hyundai Staria VIP Minivan",
+      "vehicleType": "Minivan",
+      "capacity": 8,
+      "driverName": "Mulugeta Hailu",
+      "driverPhone": "+251 911 440 781",
+      "driverLicense": "AA-DL-91205",
+      "assignedTour": "Unassigned (Workshop)",
+      "status": "Maintenance",
+      "odometerKm": 35800,
+      "nextServiceKm": 36000
+    }
+  ],
+  "fleetLogs": [
+    {
+      "id": "flog-1",
+      "vehicleId": "veh-1",
+      "plateNumber": "ET-3-B49201",
+      "logType": "Fuel",
+      "date": "2026-11-29",
+      "routeOrDetail": "Bahir Dar — Gondar Depot Refuel",
+      "driverName": "Yonas Alemu",
+      "fuelLiters": 92,
+      "costUsd": 118,
+      "status": "Completed"
+    },
+    {
+      "id": "flog-2",
+      "vehicleId": "veh-4",
+      "plateNumber": "ET-3-C11820",
+      "logType": "Maintenance",
+      "date": "2026-11-30",
+      "routeOrDetail": "Brake pad replacement & 35,000 km inspection",
+      "driverName": "Mulugeta Hailu",
+      "fuelLiters": 0,
+      "costUsd": 340,
+      "status": "In Progress"
+    },
+    {
+      "id": "flog-3",
+      "vehicleId": "veh-2",
+      "plateNumber": "ET-3-B51884",
+      "logType": "Trip",
+      "date": "2026-12-06",
+      "routeOrDetail": "Semera — Lake Afdera — Erta Ale Convoy",
+      "driverName": "Abebe Kebede",
+      "fuelLiters": 140,
+      "costUsd": 185,
+      "status": "Scheduled"
+    }
+  ],
+  "operations": [
+    {
+      "id": "op-1",
+      "tourCode": "OP-2026-11",
+      "packageName": "Northern Historic Circuit: Lalibela, Gondar & Simien",
+      "groupName": "Zurich Heritage Society",
+      "leaderName": "Dr. Elena Rostova",
+      "destinations": [
+        "Addis Ababa",
+        "Bahir Dar",
+        "Gondar",
+        "Simien Mountains",
+        "Lalibela"
+      ],
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-12",
+      "assignedGuide": "Solomon Tsegaye",
+      "assignedVehicle": "ET-3-B49201 (Land Cruiser V8)",
+      "branch": "Addis Ababa HQ",
+      "paxCount": 8,
+      "travelers": [
+        "Dr. Elena Rostova",
+        "Hans Weber",
+        "Lukas Meyer",
+        "Sofia Keller",
+        "Martin Frei",
+        "Nina Schmid",
+        "Paul Moser",
+        "Clara Graf"
+      ],
+      "specialRequirements": "2 vegetarian meals, German/English commentary, oxygen cylinder in vehicle for Simien pass.",
+      "status": "Scheduled",
+      "completionReport": "",
+      "activities": [
+        {
+          "id": "act-1",
+          "day": 1,
+          "time": "09:00",
+          "title": "Bole International Airport VIP Meet & Greet",
+          "location": "Addis Ababa",
+          "completed": false
+        },
+        {
+          "id": "act-2",
+          "day": 1,
+          "time": "14:00",
+          "title": "National Museum & Lucy Exhibit Tour",
+          "location": "Addis Ababa",
+          "completed": false
+        },
+        {
+          "id": "act-3",
+          "day": 2,
+          "time": "08:30",
+          "title": "Lake Tana Boat Excursion to Zege Peninsula",
+          "location": "Bahir Dar",
+          "completed": false
+        }
+      ],
+      "memberArrivals": [
+        {
+          "name": "Dr. Elena Rostova",
+          "arrivalDate": "2026-12-04",
+          "departureDate": "2026-12-12",
+          "flightNumber": "ET 737 (ZRH-ADD)",
+          "notes": "VIP Lounge pickup"
+        },
+        {
+          "name": "Hans Weber",
+          "arrivalDate": "2026-12-04",
+          "departureDate": "2026-12-12",
+          "flightNumber": "ET 737 (ZRH-ADD)"
+        },
+        {
+          "name": "Lukas Meyer",
+          "arrivalDate": "2026-12-04",
+          "departureDate": "2026-12-12",
+          "flightNumber": "ET 737 (ZRH-ADD)"
+        },
+        {
+          "name": "Sofia Keller",
+          "arrivalDate": "2026-12-05",
+          "departureDate": "2026-12-12",
+          "flightNumber": "TK 677 (IST-ADD)",
+          "notes": "Late night arrival; Skylight transfer"
+        },
+        {
+          "name": "Martin Frei",
+          "arrivalDate": "2026-12-04",
+          "departureDate": "2026-12-12",
+          "flightNumber": "ET 737 (ZRH-ADD)"
+        },
+        {
+          "name": "Nina Schmid",
+          "arrivalDate": "2026-12-05",
+          "departureDate": "2026-12-13",
+          "flightNumber": "TK 677 (IST-ADD)",
+          "notes": "Extended 1 night Addis"
+        },
+        {
+          "name": "Paul Moser",
+          "arrivalDate": "2026-12-04",
+          "departureDate": "2026-12-12",
+          "flightNumber": "ET 737 (ZRH-ADD)"
+        },
+        {
+          "name": "Clara Graf",
+          "arrivalDate": "2026-12-04",
+          "departureDate": "2026-12-12",
+          "flightNumber": "ET 737 (ZRH-ADD)"
+        }
+      ]
+    },
+    {
+      "id": "op-2",
+      "tourCode": "OP-2026-12",
+      "packageName": "Danakil Depression & Erta Ale Expedition",
+      "groupName": "Atlas Photo Expedition",
+      "leaderName": "Marcus Vance",
+      "destinations": [
+        "Semera",
+        "Lake Afdera",
+        "Erta Ale",
+        "Dallol"
+      ],
+      "startDate": "2026-11-28",
+      "endDate": "2026-12-02",
+      "assignedGuide": "Kiflework Desta",
+      "assignedVehicle": "ET-3-B51884 (Land Cruiser Hardtop)",
+      "branch": "Addis Ababa HQ",
+      "paxCount": 5,
+      "travelers": [
+        "Marcus Vance",
+        "Amina Noor",
+        "Jonas Lind",
+        "Tariq Al-Mansoor",
+        "Elena Vance"
+      ],
+      "specialRequirements": "Night crater trek permits cleared with Afar regional office.",
+      "status": "In Progress",
+      "completionReport": "",
+      "activities": [
+        {
+          "id": "act-4",
+          "day": 1,
+          "time": "10:00",
+          "title": "Semera Airport Arrival & Convoy Briefing",
+          "location": "Semera",
+          "completed": true
+        },
+        {
+          "id": "act-5",
+          "day": 2,
+          "time": "17:30",
+          "title": "Erta Ale Rim Ascent & Lava Observation",
+          "location": "Erta Ale",
+          "completed": true
+        },
+        {
+          "id": "act-6",
+          "day": 3,
+          "time": "06:00",
+          "title": "Dallol Sulfur Terraces & Salt Flats",
+          "location": "Dallol",
+          "completed": false
+        }
+      ],
+      "memberArrivals": [
+        {
+          "name": "Marcus Vance",
+          "arrivalDate": "2026-11-28",
+          "departureDate": "2026-12-02",
+          "flightNumber": "TK 677 (LHR-ADD)"
+        },
+        {
+          "name": "Amina Noor",
+          "arrivalDate": "2026-11-28",
+          "departureDate": "2026-12-02",
+          "flightNumber": "ET 601 (DXB-ADD)"
+        },
+        {
+          "name": "Jonas Lind",
+          "arrivalDate": "2026-11-27",
+          "departureDate": "2026-12-03",
+          "flightNumber": "LH 598 (FRA-ADD)",
+          "notes": "Early arrival 1 day prior"
+        },
+        {
+          "name": "Tariq Al-Mansoor",
+          "arrivalDate": "2026-11-28",
+          "departureDate": "2026-12-02",
+          "flightNumber": "ET 601 (DXB-ADD)"
+        },
+        {
+          "name": "Elena Vance",
+          "arrivalDate": "2026-11-28",
+          "departureDate": "2026-12-02",
+          "flightNumber": "TK 677 (LHR-ADD)"
+        }
+      ]
+    },
+    {
+      "id": "op-3",
+      "tourCode": "OP-2026-09",
+      "packageName": "Bale Mountains & Rift Valley Lakes",
+      "groupName": "Nordic Birding Circle",
+      "leaderName": "Henrik Solberg",
+      "destinations": [
+        "Hawassa",
+        "Dinsho",
+        "Sanetti Plateau"
+      ],
+      "startDate": "2026-11-18",
+      "endDate": "2026-11-24",
+      "assignedGuide": "Solomon Tsegaye",
+      "assignedVehicle": "ET-3-A90312 (Coaster Bus)",
+      "branch": "Hawassa Branch",
+      "paxCount": 10,
+      "travelers": [
+        "Henrik Solberg",
+        "Astrid Holm",
+        "Lars Nygaard",
+        "Kari Bakke",
+        "Erik Lund",
+        "Maja Olsen",
+        "Nils Berg",
+        "Eva Dahl",
+        "Olav Strand",
+        "Ingrid Vik"
+      ],
+      "specialRequirements": "Spotting scopes and endemic Ethiopian wolf conservation briefing.",
+      "status": "Completed",
+      "completionReport": "Completed on schedule with 10/10 traveler satisfaction. 4 Ethiopian wolf sightings recorded on Sanetti Plateau; zero vehicle incidents.",
+      "activities": [
+        {
+          "id": "act-7",
+          "day": 1,
+          "time": "07:00",
+          "title": "Lake Ziway Birding Walk",
+          "location": "Rift Valley",
+          "completed": true
+        },
+        {
+          "id": "act-8",
+          "day": 3,
+          "time": "06:30",
+          "title": "Sanetti Plateau High-Altitude Trek",
+          "location": "Bale Mountains",
+          "completed": true
+        }
+      ],
+      "memberArrivals": [
+        {
+          "name": "Henrik Solberg",
+          "arrivalDate": "2026-11-18",
+          "departureDate": "2026-11-24",
+          "flightNumber": "ET 715 (OSL-ADD)"
+        },
+        {
+          "name": "Astrid Holm",
+          "arrivalDate": "2026-11-18",
+          "departureDate": "2026-11-24",
+          "flightNumber": "ET 715 (OSL-ADD)"
+        },
+        {
+          "name": "Lars Nygaard",
+          "arrivalDate": "2026-11-17",
+          "departureDate": "2026-11-25",
+          "flightNumber": "KL 535 (AMS-ADD)"
+        },
+        {
+          "name": "Kari Bakke",
+          "arrivalDate": "2026-11-18",
+          "departureDate": "2026-11-24",
+          "flightNumber": "ET 715 (OSL-ADD)"
+        }
+      ]
+    },
+    {
+      "id": "op-4",
+      "tourCode": "OP-2026-08",
+      "packageName": "Northern Historic Circuit: Lalibela, Gondar & Simien",
+      "groupName": "Bavaria Alpine Club",
+      "leaderName": "Klaus Richter",
+      "destinations": [
+        "Addis Ababa",
+        "Gondar",
+        "Simien Mountains",
+        "Lalibela"
+      ],
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-09",
+      "assignedGuide": "Solomon Tsegaye",
+      "assignedVehicle": "Unassigned",
+      "branch": "Addis Ababa HQ",
+      "paxCount": 6,
+      "travelers": [
+        "Klaus Richter",
+        "Sabine Bauer",
+        "Stefan Hoffmann",
+        "Petra Braun",
+        "Frank Wagner",
+        "Monika Beck"
+      ],
+      "memberArrivals": [
+        {
+          "name": "Klaus Richter",
+          "arrivalDate": "2026-12-01",
+          "departureDate": "2026-12-09",
+          "flightNumber": "LH 598 (MUC-ADD)"
+        },
+        {
+          "name": "Sabine Bauer",
+          "arrivalDate": "2026-12-01",
+          "departureDate": "2026-12-09",
+          "flightNumber": "LH 598 (MUC-ADD)"
+        }
+      ],
+      "specialRequirements": "High-altitude trek permits.",
+      "status": "Cancelled",
+      "cancellationReason": "Postponed by group due to European winter flight re-routing.",
+      "cancelledAt": "2026-11-22",
+      "completionReport": "",
+      "activities": []
+    },
+    {
+      "id": "op-5",
+      "tourCode": "OP-2026-10",
+      "packageName": "Danakil Depression & Erta Ale Expedition",
+      "groupName": "Tokyo Heritage Explorers",
+      "leaderName": "Kenji Takahashi",
+      "destinations": [
+        "Semera",
+        "Erta Ale",
+        "Dallol"
+      ],
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-15",
+      "assignedGuide": "Kiflework Desta",
+      "assignedVehicle": "Unassigned",
+      "branch": "Addis Ababa HQ",
+      "paxCount": 4,
+      "travelers": [
+        "Kenji Takahashi",
+        "Yumi Sato",
+        "Haruto Tanaka",
+        "Aoi Watanabe"
+      ],
+      "memberArrivals": [
+        {
+          "name": "Kenji Takahashi",
+          "arrivalDate": "2026-12-10",
+          "departureDate": "2026-12-15",
+          "flightNumber": "ET 673 (NRT-ADD)"
+        },
+        {
+          "name": "Yumi Sato",
+          "arrivalDate": "2026-12-10",
+          "departureDate": "2026-12-15",
+          "flightNumber": "ET 673 (NRT-ADD)"
+        }
+      ],
+      "specialRequirements": "Japanese-speaking escort requested.",
+      "status": "Cancelled",
+      "cancellationReason": "Client requested transfer to March 2027 departure.",
+      "cancelledAt": "2026-11-26",
+      "completionReport": "",
+      "activities": []
+    }
+  ],
+  "invoices": [
+    {
+      "id": "inv-1",
+      "invoiceNumber": "INV-2026-0891",
+      "customerName": "Zurich Heritage Society (Dr. Elena Rostova)",
+      "reference": "OP-2026-11",
+      "issueDate": "2026-11-24",
+      "dueDate": "2026-12-03",
+      "subtotalUsd": 16000,
+      "taxRatePct": 15,
+      "taxUsd": 2400,
+      "totalUsd": 18400,
+      "paidUsd": 18400,
+      "status": "Paid"
+    },
+    {
+      "id": "inv-2",
+      "invoiceNumber": "INV-2026-0892",
+      "customerName": "Atlas Photo Expedition (Marcus Vance)",
+      "reference": "OP-2026-12",
+      "issueDate": "2026-11-25",
+      "dueDate": "2026-12-05",
+      "subtotalUsd": 7174,
+      "taxRatePct": 15,
+      "taxUsd": 1076,
+      "totalUsd": 8250,
+      "paidUsd": 5000,
+      "status": "Partial"
+    },
+    {
+      "id": "inv-3",
+      "invoiceNumber": "INV-2026-0893",
+      "customerName": "Nordic Birding Circle (Henrik Solberg)",
+      "reference": "OP-2026-09",
+      "issueDate": "2026-11-12",
+      "dueDate": "2026-11-22",
+      "subtotalUsd": 13000,
+      "taxRatePct": 15,
+      "taxUsd": 1950,
+      "totalUsd": 14950,
+      "paidUsd": 14950,
+      "status": "Paid"
+    },
+    {
+      "id": "inv-4",
+      "invoiceNumber": "INV-2026-0894",
+      "customerName": "Abyssinia Tech PLC (Samuel Tadesse)",
+      "reference": "FLT-ET3P9W",
+      "issueDate": "2026-11-28",
+      "dueDate": "2026-12-07",
+      "subtotalUsd": 4000,
+      "taxRatePct": 15,
+      "taxUsd": 600,
+      "totalUsd": 4600,
+      "paidUsd": 0,
+      "status": "Unpaid"
+    }
+  ],
+  "vendorBills": [
+    {
+      "id": "bill-1",
+      "billNumber": "VB-2026-301",
+      "vendorName": "Ethiopian Airlines Group Desk",
+      "category": "Airline",
+      "billDate": "2026-11-25",
+      "dueDate": "2026-12-10",
+      "amountUsd": 4820,
+      "paidUsd": 4820,
+      "status": "Paid"
+    },
+    {
+      "id": "bill-2",
+      "billNumber": "VB-2026-302",
+      "vendorName": "Mezena Resort & Spa Lalibela",
+      "category": "Hotel",
+      "billDate": "2026-11-26",
+      "dueDate": "2026-12-06",
+      "amountUsd": 1860,
+      "paidUsd": 930,
+      "status": "Partial"
+    },
+    {
+      "id": "bill-3",
+      "billNumber": "VB-2026-303",
+      "vendorName": "Afar Regional Guides & Scouts Co-op",
+      "category": "Tour Partner",
+      "billDate": "2026-11-28",
+      "dueDate": "2026-12-08",
+      "amountUsd": 1150,
+      "paidUsd": 0,
+      "status": "Unpaid"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "trx-1",
+      "date": "2026-11-24",
+      "type": "Income",
+      "category": "Tour Package Settlement",
+      "description": "INV-2026-0891 Zurich Heritage Society",
+      "amountUsd": 18400,
+      "branch": "Addis Ababa HQ"
+    },
+    {
+      "id": "trx-2",
+      "date": "2026-11-25",
+      "type": "Income",
+      "category": "Deposit",
+      "description": "INV-2026-0892 Atlas Photo Expedition Deposit",
+      "amountUsd": 5000,
+      "branch": "Addis Ababa HQ"
+    },
+    {
+      "id": "trx-3",
+      "date": "2026-11-25",
+      "type": "Expense",
+      "category": "Airline Settlement",
+      "description": "Ethiopian Airlines domestic & international tickets",
+      "amountUsd": 4820,
+      "branch": "Addis Ababa HQ"
+    },
+    {
+      "id": "trx-4",
+      "date": "2026-11-29",
+      "type": "Expense",
+      "category": "Fleet Fuel",
+      "description": "Land Cruiser V8 Bahir Dar — Gondar refuel",
+      "amountUsd": 118,
+      "branch": "Bahir Dar Branch"
+    },
+    {
+      "id": "trx-5",
+      "date": "2026-11-30",
+      "type": "Expense",
+      "category": "Fleet Maintenance",
+      "description": "Hyundai Staria 35k km workshop service",
+      "amountUsd": 340,
+      "branch": "Addis Ababa HQ"
+    }
+  ],
+  "employees": [
+    {
+      "id": "emp-1",
+      "employeeCode": "HE-001",
+      "fullName": "Dawit Bekele",
+      "role": "Operations Manager",
+      "department": "Tour Operations",
+      "branch": "Addis Ababa HQ",
+      "email": "dawit@hibirethiopia.com",
+      "phone": "+251 911 201 440",
+      "baseSalaryUsd": 1450,
+      "assignedTour": "All Active Circuits",
+      "attendanceToday": "Present",
+      "joinDate": "2022-03-15",
+      "accessStatus": "Active"
+    },
+    {
+      "id": "emp-2",
+      "employeeCode": "HE-004",
+      "fullName": "Solomon Tsegaye",
+      "role": "Tour Guide",
+      "department": "Field Guiding",
+      "branch": "Addis Ababa HQ",
+      "email": "solomon.g@hibirethiopia.com",
+      "phone": "+251 911 892 310",
+      "baseSalaryUsd": 980,
+      "assignedTour": "OP-2026-11 (Northern Historic)",
+      "attendanceToday": "Present",
+      "joinDate": "2023-01-10",
+      "accessStatus": "Active"
+    },
+    {
+      "id": "emp-3",
+      "employeeCode": "HE-007",
+      "fullName": "Kiflework Desta",
+      "role": "Tour Guide",
+      "department": "Field Guiding",
+      "branch": "Bahir Dar Branch",
+      "email": "kiflework@hibirethiopia.com",
+      "phone": "+251 918 404 112",
+      "baseSalaryUsd": 950,
+      "assignedTour": "OP-2026-12 (Danakil Expedition)",
+      "attendanceToday": "On Tour",
+      "joinDate": "2023-06-01",
+      "accessStatus": "Active"
+    },
+    {
+      "id": "emp-4",
+      "employeeCode": "HE-011",
+      "fullName": "Tigist Haile",
+      "role": "Travel Consultant",
+      "department": "Sales & Ticketing",
+      "branch": "Addis Ababa HQ",
+      "email": "tigist@hibirethiopia.com",
+      "phone": "+251 911 774 520",
+      "baseSalaryUsd": 890,
+      "assignedTour": "Corporate Accounts & Dubai Desk",
+      "attendanceToday": "Present",
+      "joinDate": "2024-02-12",
+      "accessStatus": "Active"
+    },
+    {
+      "id": "emp-5",
+      "employeeCode": "HE-014",
+      "fullName": "Yonas Alemu",
+      "role": "Driver",
+      "department": "Fleet & Logistics",
+      "branch": "Lalibela Branch",
+      "email": "yonas.fleet@hibirethiopia.com",
+      "phone": "+251 911 604 320",
+      "baseSalaryUsd": 680,
+      "assignedTour": "OP-2026-11 (ET-3-B49201)",
+      "attendanceToday": "On Tour",
+      "joinDate": "2022-11-05",
+      "accessStatus": "Active"
+    }
+  ],
+  "leaves": [
+    {
+      "id": "lv-1",
+      "employeeId": "emp-3",
+      "employeeName": "Kiflework Desta",
+      "leaveType": "Field Rest",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-07",
+      "days": 4,
+      "reason": "Post-Danakil expedition mandatory rest days.",
+      "status": "Pending"
+    },
+    {
+      "id": "lv-2",
+      "employeeId": "emp-4",
+      "employeeName": "Tigist Haile",
+      "leaveType": "Annual",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-24",
+      "days": 5,
+      "reason": "Family holiday travel.",
+      "status": "Approved"
+    }
+  ],
+  "payroll": [
+    {
+      "id": "pay-1",
+      "employeeId": "emp-1",
+      "employeeName": "Dawit Bekele",
+      "role": "Operations Manager",
+      "month": "2026-11",
+      "baseSalaryUsd": 1450,
+      "allowanceUsd": 150,
+      "taxDeductionUsd": 240,
+      "netPayUsd": 1360,
+      "status": "Paid"
+    },
+    {
+      "id": "pay-2",
+      "employeeId": "emp-2",
+      "employeeName": "Solomon Tsegaye",
+      "role": "Tour Guide",
+      "month": "2026-11",
+      "baseSalaryUsd": 980,
+      "allowanceUsd": 220,
+      "taxDeductionUsd": 165,
+      "netPayUsd": 1035,
+      "status": "Paid"
+    },
+    {
+      "id": "pay-3",
+      "employeeId": "emp-3",
+      "employeeName": "Kiflework Desta",
+      "role": "Tour Guide",
+      "month": "2026-11",
+      "baseSalaryUsd": 950,
+      "allowanceUsd": 260,
+      "taxDeductionUsd": 160,
+      "netPayUsd": 1050,
+      "status": "Pending"
+    },
+    {
+      "id": "pay-4",
+      "employeeId": "emp-4",
+      "employeeName": "Tigist Haile",
+      "role": "Travel Consultant",
+      "month": "2026-11",
+      "baseSalaryUsd": 890,
+      "allowanceUsd": 110,
+      "taxDeductionUsd": 140,
+      "netPayUsd": 860,
+      "status": "Paid"
+    }
+  ],
+  "visas": [
+    {
+      "id": "vis-1",
+      "applicantName": "Samuel Tadesse",
+      "passportNumber": "ET4419082",
+      "destinationCountry": "United Arab Emirates",
+      "visaType": "Tourist",
+      "submittedDate": "2026-11-27",
+      "appointmentDate": "2026-12-03",
+      "requirementsMet": "Passport 6m+, Flight itinerary, Hotel voucher, Photo",
+      "feeUsd": 145,
+      "status": "Processing"
+    },
+    {
+      "id": "vis-2",
+      "applicantName": "Dr. Elena Rostova",
+      "passportNumber": "CH9948210",
+      "destinationCountry": "Ethiopia",
+      "visaType": "e-Visa",
+      "submittedDate": "2026-11-20",
+      "appointmentDate": "2026-11-22",
+      "requirementsMet": "e-Visa electronic approval granted",
+      "feeUsd": 82,
+      "status": "Approved"
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc-1",
+      "ownerName": "Dr. Elena Rostova",
+      "docType": "Passport",
+      "documentNumber": "CH9948210",
+      "referenceTour": "OP-2026-11",
+      "expiryDate": "2030-08-14",
+      "verified": true
+    },
+    {
+      "id": "doc-2",
+      "ownerName": "Marcus Vance",
+      "docType": "Permit",
+      "documentNumber": "AFAR-DNK-9921",
+      "referenceTour": "OP-2026-12",
+      "expiryDate": "2026-12-10",
+      "verified": true
+    },
+    {
+      "id": "doc-3",
+      "ownerName": "Samuel Tadesse",
+      "docType": "Hotel Voucher",
+      "documentNumber": "DXB-JWM-4012",
+      "referenceTour": "INT-DXB-06",
+      "expiryDate": "2026-12-20",
+      "verified": false
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "sup-1",
+      "name": "Ethiopian Airlines Group Desk",
+      "category": "Airline",
+      "city": "Addis Ababa",
+      "contactPerson": "Meron Hailu",
+      "phone": "+251 115 178 400",
+      "email": "groups@ethiopianairlines.com",
+      "contractTerms": "Net 15 Corporate BSP Settlement",
+      "status": "Active"
+    },
+    {
+      "id": "sup-2",
+      "name": "Kuriftu Resorts & Spa Group",
+      "category": "Hotel",
+      "city": "Bishoftu & Bahir Dar",
+      "contactPerson": "Biniyam Assefa",
+      "phone": "+251 114 330 220",
+      "email": "trade@kurifturesorts.com",
+      "contractTerms": "18% Tour Operator Contract Rate",
+      "status": "Active"
+    },
+    {
+      "id": "sup-3",
+      "name": "Afar Regional Guides & Scouts Co-op",
+      "category": "Tour Partner",
+      "city": "Semera",
+      "contactPerson": "Ahmed Ali",
+      "phone": "+251 336 660 118",
+      "email": "dispatch@afarscouts.et",
+      "contractTerms": "Cash on arrival / 7-day invoice",
+      "status": "Active"
+    }
+  ],
+  "procurement": [
+    {
+      "id": "po-1",
+      "poNumber": "PO-2026-104",
+      "supplierName": "Highland Outdoor Gear Addis",
+      "itemDescription": "12 Expedition Sleeping Bags & 4 Portable Oxygen Cylinders",
+      "requestedBy": "Dawit Bekele",
+      "requestDate": "2026-11-26",
+      "amountUsd": 1420,
+      "status": "Approved"
+    },
+    {
+      "id": "po-2",
+      "poNumber": "PO-2026-105",
+      "supplierName": "Afar Regional Guides & Scouts Co-op",
+      "itemDescription": "Erta Ale Camel Logistics & Security Escort Allocation (Dec)",
+      "requestedBy": "Kiflework Desta",
+      "requestDate": "2026-11-29",
+      "amountUsd": 860,
+      "status": "Requested"
+    }
+  ],
+  "commissions": [
+    {
+      "id": "com-1",
+      "agentName": "Dawit Bekele",
+      "channel": "Internal Sales",
+      "bookingReference": "OP-2026-11",
+      "bookingTotalUsd": 18400,
+      "ratePct": 4,
+      "commissionUsd": 736,
+      "payoutStatus": "Paid"
+    },
+    {
+      "id": "com-2",
+      "agentName": "Alpine Horizons Partner",
+      "channel": "Sub-Agent",
+      "bookingReference": "OP-2026-12",
+      "bookingTotalUsd": 8250,
+      "ratePct": 8,
+      "commissionUsd": 660,
+      "payoutStatus": "Pending"
+    }
+  ],
+  "onlineBookings": [
+    {
+      "id": "web-1",
+      "requestCode": "WEB-2026-71",
+      "customerName": "Sophia Lindqvist",
+      "email": "sophia.l@stockholmtravel.se",
+      "phone": "+46 70 412 8890",
+      "packageId": "pkg-1",
+      "packageName": "Northern Historic Circuit: Lalibela, Gondar & Simien",
+      "preferredDate": "2027-01-14",
+      "travelersCount": 4,
+      "estimatedTotalUsd": 9200,
+      "notes": "Interested in upgrading Lalibela nights to Mezena Resort.",
+      "status": "Pending Review"
+    },
+    {
+      "id": "web-2",
+      "requestCode": "WEB-2026-72",
+      "customerName": "Daniel Okafor",
+      "email": "d.okafor@lagosventures.ng",
+      "phone": "+234 803 551 9021",
+      "packageId": "pkg-3",
+      "packageName": "Dubai Executive & Desert Heritage Escape",
+      "preferredDate": "2026-12-22",
+      "travelersCount": 2,
+      "estimatedTotalUsd": 3800,
+      "notes": "Requesting visa assistance alongside package.",
+      "status": "Pending Review"
+    }
+  ],
+  "branches": [
+    {
+      "id": "br-1",
+      "code": "ADD-HQ",
+      "name": "Addis Ababa HQ (Bole)",
+      "city": "Addis Ababa",
+      "managerName": "Dawit Bekele",
+      "phone": "+251 116 629 100",
+      "staffCount": 14,
+      "monthlyRevenueUsd": 42500,
+      "status": "Active"
+    },
+    {
+      "id": "br-2",
+      "code": "BJR-02",
+      "name": "Bahir Dar Lake Tana Desk",
+      "city": "Bahir Dar",
+      "managerName": "Kiflework Desta",
+      "phone": "+251 582 204 119",
+      "staffCount": 5,
+      "monthlyRevenueUsd": 11200,
+      "status": "Active"
+    },
+    {
+      "id": "br-3",
+      "code": "LLI-03",
+      "name": "Lalibela Field Office",
+      "city": "Lalibela",
+      "managerName": "Yonas Alemu",
+      "phone": "+251 333 360 882",
+      "staffCount": 4,
+      "monthlyRevenueUsd": 9800,
+      "status": "Active"
+    },
+    {
+      "id": "br-4",
+      "code": "HWS-04",
+      "name": "Hawassa Rift Valley Desk",
+      "city": "Hawassa",
+      "managerName": "Selamawit Girma",
+      "phone": "+251 462 209 300",
+      "staffCount": 3,
+      "monthlyRevenueUsd": 6400,
+      "status": "Seasonal",
+      "country": "Ethiopia",
+      "branchType": "Domestic"
+    },
+    {
+      "id": "br-5",
+      "code": "FBR-DXB",
+      "name": "ሂብር ኢትዮጵያ ጉዞዎች — Foreign Branch (Dubai)",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "branchType": "Foreign",
+      "managerName": "Rahel Tesfaye",
+      "phone": "+971 4 388 7420",
+      "staffCount": 6,
+      "monthlyRevenueUsd": 26800,
+      "status": "Active"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "not-1",
+      "recipient": "e.rostova@zurichheritage.ch",
+      "channel": "Email",
+      "subject": "Final Boarding & Lalibela Meet-Greet Briefing (OP-2026-11)",
+      "triggerType": "Booking Reminder",
+      "scheduledFor": "2026-12-02 09:00",
+      "status": "Queued"
+    },
+    {
+      "id": "not-2",
+      "recipient": "+251 911 248 910",
+      "channel": "SMS",
+      "subject": "Invoice INV-2026-0894 Payment Reminder — Abyssinia Tech PLC",
+      "triggerType": "Payment Due",
+      "scheduledFor": "2026-12-01 10:00",
+      "status": "Queued"
+    },
+    {
+      "id": "not-3",
+      "recipient": "mvance@expeditionatlas.uk",
+      "channel": "Email",
+      "subject": "ET Flight TK677 Confirmation & Semera Transfer Ready",
+      "triggerType": "Flight Alert",
+      "scheduledFor": "2026-11-29 14:30",
+      "status": "Sent"
+    }
+  ],
+  "rolePermissions": [
+    {
+      "id": "role-system-admin",
+      "role": "System Admin",
+      "description": "Full unrestricted administrative access across all ERP modules, finance, and staff security.",
+      "permissions": {
+        "modules": {
+          "dashboard": {
+            "view": true,
+            "manage": true
+          },
+          "crm": {
+            "view": true,
+            "manage": true
+          },
+          "packages": {
+            "view": true,
+            "manage": true
+          },
+          "flights": {
+            "view": true,
+            "manage": true
+          },
+          "hotels": {
+            "view": true,
+            "manage": true
+          },
+          "fleet": {
+            "view": true,
+            "manage": true
+          },
+          "operations": {
+            "view": true,
+            "manage": true
+          },
+          "finance": {
+            "view": true,
+            "manage": true
+          },
+          "hrm": {
+            "view": true,
+            "manage": true
+          },
+          "extensions": {
+            "view": true,
+            "manage": true
+          }
+        },
+        "canDeleteRecords": true,
+        "canApproveLeavesAndPayroll": true,
+        "canManageRoles": true,
+        "canExportReports": true
+      }
+    },
+    {
+      "id": "role-operations-manager",
+      "role": "Operations Manager",
+      "description": "Full operational leadership across tours, CRM, partner bookings, HR approvals, and role oversight.",
+      "permissions": {
+        "modules": {
+          "dashboard": {
+            "view": true,
+            "manage": true
+          },
+          "crm": {
+            "view": true,
+            "manage": true
+          },
+          "packages": {
+            "view": true,
+            "manage": true
+          },
+          "flights": {
+            "view": true,
+            "manage": true
+          },
+          "hotels": {
+            "view": true,
+            "manage": true
+          },
+          "fleet": {
+            "view": true,
+            "manage": true
+          },
+          "operations": {
+            "view": true,
+            "manage": true
+          },
+          "finance": {
+            "view": true,
+            "manage": true
+          },
+          "hrm": {
+            "view": true,
+            "manage": true
+          },
+          "extensions": {
+            "view": true,
+            "manage": true
+          }
+        },
+        "canDeleteRecords": true,
+        "canApproveLeavesAndPayroll": true,
+        "canManageRoles": true,
+        "canExportReports": true
+      }
+    },
+    {
+      "id": "role-branch-manager",
+      "role": "Branch Manager",
+      "description": "Branch-level management of sales, tours, fleet, hotels, and leave approvals with read-only finance.",
+      "permissions": {
+        "modules": {
+          "dashboard": {
+            "view": true,
+            "manage": true
+          },
+          "crm": {
+            "view": true,
+            "manage": true
+          },
+          "packages": {
+            "view": true,
+            "manage": true
+          },
+          "flights": {
+            "view": true,
+            "manage": true
+          },
+          "hotels": {
+            "view": true,
+            "manage": true
+          },
+          "fleet": {
+            "view": true,
+            "manage": true
+          },
+          "operations": {
+            "view": true,
+            "manage": true
+          },
+          "finance": {
+            "view": true,
+            "manage": false
+          },
+          "hrm": {
+            "view": true,
+            "manage": true
+          },
+          "extensions": {
+            "view": true,
+            "manage": true
+          }
+        },
+        "canDeleteRecords": false,
+        "canApproveLeavesAndPayroll": true,
+        "canManageRoles": false,
+        "canExportReports": true
+      }
+    },
+    {
+      "id": "role-travel-consultant",
+      "role": "Travel Consultant",
+      "description": "Front-desk sales & reservations for CRM leads, packages, flights, hotels, and tour handoffs.",
+      "permissions": {
+        "modules": {
+          "dashboard": {
+            "view": true,
+            "manage": false
+          },
+          "crm": {
+            "view": true,
+            "manage": true
+          },
+          "packages": {
+            "view": true,
+            "manage": true
+          },
+          "flights": {
+            "view": true,
+            "manage": true
+          },
+          "hotels": {
+            "view": true,
+            "manage": true
+          },
+          "fleet": {
+            "view": false,
+            "manage": false
+          },
+          "operations": {
+            "view": true,
+            "manage": true
+          },
+          "finance": {
+            "view": false,
+            "manage": false
+          },
+          "hrm": {
+            "view": false,
+            "manage": false
+          },
+          "extensions": {
+            "view": true,
+            "manage": false
+          }
+        },
+        "canDeleteRecords": false,
+        "canApproveLeavesAndPayroll": false,
+        "canManageRoles": false,
+        "canExportReports": true
+      }
+    },
+    {
+      "id": "role-accountant",
+      "role": "Accountant",
+      "description": "Full accounting, invoicing, vendor bills, payroll disbursement, and financial report exports.",
+      "permissions": {
+        "modules": {
+          "dashboard": {
+            "view": true,
+            "manage": false
+          },
+          "crm": {
+            "view": true,
+            "manage": false
+          },
+          "packages": {
+            "view": false,
+            "manage": false
+          },
+          "flights": {
+            "view": true,
+            "manage": false
+          },
+          "hotels": {
+            "view": true,
+            "manage": false
+          },
+          "fleet": {
+            "view": false,
+            "manage": false
+          },
+          "operations": {
+            "view": false,
+            "manage": false
+          },
+          "finance": {
+            "view": true,
+            "manage": true
+          },
+          "hrm": {
+            "view": true,
+            "manage": false
+          },
+          "extensions": {
+            "view": true,
+            "manage": false
+          }
+        },
+        "canDeleteRecords": false,
+        "canApproveLeavesAndPayroll": true,
+        "canManageRoles": false,
+        "canExportReports": true
+      }
+    },
+    {
+      "id": "role-tour-guide",
+      "role": "Tour Guide",
+      "description": "Field itinerary execution, daily activity checklists, and read-only access to hotel & fleet details.",
+      "permissions": {
+        "modules": {
+          "dashboard": {
+            "view": true,
+            "manage": false
+          },
+          "crm": {
+            "view": false,
+            "manage": false
+          },
+          "packages": {
+            "view": true,
+            "manage": false
+          },
+          "flights": {
+            "view": false,
+            "manage": false
+          },
+          "hotels": {
+            "view": true,
+            "manage": false
+          },
+          "fleet": {
+            "view": true,
+            "manage": false
+          },
+          "operations": {
+            "view": true,
+            "manage": true
+          },
+          "finance": {
+            "view": false,
+            "manage": false
+          },
+          "hrm": {
+            "view": false,
+            "manage": false
+          },
+          "extensions": {
+            "view": false,
+            "manage": false
+          }
+        },
+        "canDeleteRecords": false,
+        "canApproveLeavesAndPayroll": false,
+        "canManageRoles": false,
+        "canExportReports": false
+      }
+    },
+    {
+      "id": "role-driver",
+      "role": "Driver",
+      "description": "Vehicle trip logs, fuel/maintenance entries, and read-only view of assigned tour schedules.",
+      "permissions": {
+        "modules": {
+          "dashboard": {
+            "view": true,
+            "manage": false
+          },
+          "crm": {
+            "view": false,
+            "manage": false
+          },
+          "packages": {
+            "view": false,
+            "manage": false
+          },
+          "flights": {
+            "view": false,
+            "manage": false
+          },
+          "hotels": {
+            "view": false,
+            "manage": false
+          },
+          "fleet": {
+            "view": true,
+            "manage": true
+          },
+          "operations": {
+            "view": true,
+            "manage": false
+          },
+          "finance": {
+            "view": false,
+            "manage": false
+          },
+          "hrm": {
+            "view": false,
+            "manage": false
+          },
+          "extensions": {
+            "view": false,
+            "manage": false
+          }
+        },
+        "canDeleteRecords": false,
+        "canApproveLeavesAndPayroll": false,
+        "canManageRoles": false,
+        "canExportReports": false
+      }
+    }
+  ],
+  "customerAccounts": [
+    {
+      "id": "cacc-demo-admin",
+      "fullName": "Hibir Demo Admin",
+      "email": "admin@hibirethiopia.com",
+      "phone": "+251 11 557 4200",
+      "nationality": "Ethiopia",
+      "passwordHash": "82a7245ec23fb81fb71a406fdf533e1a:57b018836eae5413fdeaa6d2c9d3394a4692a288de3b6d59f4345fc53e3292339a57ef5f48ea2169306c38f15e8e2978bee79098b11fc5b6eac55fabc58d555f",
+      "createdAt": "2026-12-09"
+    }
+  ],
+  "portalBookings": [],
+  "supportInquiries": [],
+  "foreignDispatches": [
+    {
+      "id": "fbd-1",
+      "dispatchCode": "FB-2026-301",
+      "branchId": "br-5",
+      "branchCode": "FBR-DXB",
+      "branchName": "ሂብር ኢትዮጵያ ጉዞዎች — Foreign Branch (Dubai)",
+      "dispatchType": "Group",
+      "groupName": "Gulf Diaspora Heritage Delegation",
+      "leaderName": "Dr. Elena Rostova",
+      "travelerCount": 2,
+      "customers": [
+        {
+          "customerId": "cust-1",
+          "fullName": "Dr. Elena Rostova",
+          "email": "e.rostova@zurichheritage.ch",
+          "phone": "+41 44 580 2214",
+          "nationality": "Switzerland",
+          "passportNumber": "CH9948210"
+        },
+        {
+          "customerId": "cust-4",
+          "fullName": "Hana Mekonnen",
+          "email": "hana.m@kigaliinvestors.rw",
+          "phone": "+250 788 319 402",
+          "nationality": "Rwanda",
+          "passportNumber": "RW3091842"
+        }
+      ],
+      "packageId": "pkg-1",
+      "packageName": "Northern Historic Circuit: Lalibela, Gondar & Simien",
+      "arrivalDate": "2026-12-20",
+      "departureDate": "2026-12-29",
+      "flightNumber": "ET 601 (DXB-ADD)",
+      "notes": "Foreign branch confirmed hotel upgrades in Lalibela and English-speaking guide.",
+      "status": "Sent to HQ",
+      "createdAt": "2026-12-06 11:20"
+    },
+    {
+      "id": "fbd-2",
+      "dispatchCode": "FB-2026-302",
+      "branchId": "br-5",
+      "branchCode": "FBR-DXB",
+      "branchName": "ሂብር ኢትዮጵያ ጉዞዎች — Foreign Branch (Dubai)",
+      "dispatchType": "Individual",
+      "groupName": "Individual Traveler · Marcus Vance",
+      "leaderName": "Marcus Vance",
+      "travelerCount": 1,
+      "customers": [
+        {
+          "customerId": "cust-3",
+          "fullName": "Marcus Vance",
+          "email": "mvance@expeditionatlas.uk",
+          "phone": "+44 20 7946 0812",
+          "nationality": "United Kingdom",
+          "passportNumber": "UK7721904"
+        }
+      ],
+      "packageId": "pkg-2",
+      "packageName": "Danakil Depression & Erta Ale Expedition",
+      "arrivalDate": "2026-12-18",
+      "departureDate": "2026-12-23",
+      "flightNumber": "ET 603 (DXB-ADD)",
+      "notes": "Solo photographer forwarded from Dubai Foreign Branch with extra gear permit.",
+      "status": "Received by HQ",
+      "createdAt": "2026-12-05 15:45"
+    }
+  ]
+}
