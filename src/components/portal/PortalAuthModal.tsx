@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { Lock, Mail, Phone, User, X, Globe } from 'lucide-react';
-import { portalPost, setCustomerToken } from '../../lib/api';
+import { createSampleCustomerUser, persistDemoCustomer } from '../../lib/api';
 import type { PortalCustomerUser } from '../../types/erp';
 
 interface PortalAuthModalProps {
@@ -23,31 +23,19 @@ export default function PortalAuthModal({
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState('');
 
-  const handleSubmit = async (e: FormEvent) => {
+  const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
     setError('');
     setSubmitting(true);
-    try {
-      if (mode === 'login') {
-        const res = await portalPost<{ token: string; user: PortalCustomerUser }>(
-          '/api/portal/login',
-          { email, password }
-        );
-        setCustomerToken(res.token);
-        onSuccess(res.user);
-      } else {
-        const res = await portalPost<{ token: string; user: PortalCustomerUser }>(
-          '/api/portal/register',
-          { fullName, email, phone, nationality, password }
-        );
-        setCustomerToken(res.token);
-        onSuccess(res.user);
-      }
-    } catch (err) {
-      setError(err instanceof Error ? err.message : 'Authentication failed. Please try again.');
-    } finally {
-      setSubmitting(false);
-    }
+    const sampleUser = createSampleCustomerUser({
+      fullName: mode === 'register' ? fullName : undefined,
+      email: email.trim() || 'admin',
+      phone: mode === 'register' ? phone : undefined,
+      nationality: mode === 'register' ? nationality : undefined,
+    });
+    persistDemoCustomer(sampleUser, true, email.trim() || 'admin');
+    setSubmitting(false);
+    onSuccess(sampleUser);
   };
 
   return (
@@ -126,7 +114,6 @@ export default function PortalAuthModal({
                   <User className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-subtle" />
                   <input
                     type="text"
-                    required
                     value={fullName}
                     onChange={(e) => setFullName(e.target.value)}
                     placeholder="Abebe Bikila"
@@ -144,7 +131,6 @@ export default function PortalAuthModal({
                     <Phone className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-subtle" />
                     <input
                       type="tel"
-                      required
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
                       placeholder="+251 911 234 567"
@@ -178,8 +164,7 @@ export default function PortalAuthModal({
             <div className="relative">
               <Mail className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-subtle" />
               <input
-                type={mode === 'login' ? 'text' : 'email'}
-                required
+                type="text"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder={mode === 'login' ? 'admin or traveler@example.com' : 'traveler@example.com'}
@@ -196,11 +181,9 @@ export default function PortalAuthModal({
               <Lock className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-subtle" />
               <input
                 type="password"
-                required
-                minLength={4}
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
-                placeholder="admin (or min 4 characters)"
+                placeholder="Any password or leave blank (demo)"
                 className="w-full rounded-lg border border-line-strong bg-surface-alt py-2.5 pl-9 pr-3 text-sm text-ink placeholder:text-subtle focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20"
               />
             </div>

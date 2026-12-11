@@ -16,7 +16,10 @@ import ToursView from './components/portal/ToursView';
 import {
   clearCustomerSession,
   getStoredCustomerToken,
+  getStoredDemoBookings,
+  getStoredDemoCustomer,
   portalGet,
+  saveStoredDemoBookings,
   setCustomerToken,
 } from './lib/api';
 import type {
@@ -71,12 +74,16 @@ export default function App() {
   const [preferredGuests, setPreferredGuests] = useState(2);
   const [supportTab, setSupportTab] = useState<'about' | 'contact' | 'faq'>('about');
 
-  // Customer account & booking history
-  const [customer, setCustomer] = useState<PortalCustomerUser | null>(null);
-  const [restoringSession, setRestoringSession] = useState<boolean>(() =>
-    Boolean(getStoredCustomerToken())
+  // Customer account & booking history (sample client-side login)
+  const [customer, setCustomer] = useState<PortalCustomerUser | null>(() =>
+    getStoredDemoCustomer()
   );
-  const [bookings, setBookings] = useState<PortalBooking[]>([]);
+  const [restoringSession, setRestoringSession] = useState<boolean>(() =>
+    !getStoredDemoCustomer() && Boolean(getStoredCustomerToken())
+  );
+  const [bookings, setBookings] = useState<PortalBooking[]>(() =>
+    getStoredDemoBookings<PortalBooking>()
+  );
   const [bookingsLoading, setBookingsLoading] = useState(false);
   const [authModalMode, setAuthModalMode] = useState<'login' | 'register' | null>(null);
   const [gmpQuotaExceeded, setGmpQuotaExceeded] = useState(false);
@@ -136,18 +143,28 @@ export default function App() {
   }, [loadCatalog]);
 
   const loadMyBookings = useCallback(async () => {
+    const storedToken = getStoredCustomerToken();
+    if (!storedToken) {
+      setBookings(getStoredDemoBookings<PortalBooking>());
+      setBookingsLoading(false);
+      return;
+    }
     setBookingsLoading(true);
     try {
       const list = await portalGet<PortalBooking[]>('/api/portal/bookings');
       setBookings(list);
     } catch {
-      setBookings([]);
+      setBookings(getStoredDemoBookings<PortalBooking>());
     } finally {
       setBookingsLoading(false);
     }
   }, []);
 
   useEffect(() => {
+    if (getStoredDemoCustomer()) {
+      setRestoringSession(false);
+      return;
+    }
     const storedToken = getStoredCustomerToken();
     if (!storedToken) {
       setRestoringSession(false);
@@ -247,12 +264,20 @@ export default function App() {
 
   const handleBookingCreated = (booking: PortalBooking) => {
     if (customer) {
-      setBookings((prev) => [booking, ...prev]);
+      setBookings((prev) => {
+        const next = [booking, ...prev];
+        saveStoredDemoBookings(next);
+        return next;
+      });
     }
   };
 
   const handleBookingUpdated = (updated: PortalBooking) => {
-    setBookings((prev) => prev.map((b) => (b.id === updated.id ? updated : b)));
+    setBookings((prev) => {
+      const next = prev.map((b) => (b.id === updated.id ? updated : b));
+      saveStoredDemoBookings(next);
+      return next;
+    });
   };
 
   if (showErp) {

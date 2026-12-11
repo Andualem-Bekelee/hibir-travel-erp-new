@@ -29,41 +29,23 @@ class ErpRepository {
   private useMongo = false;
   private cache: ErpDatabaseState | null = null;
 
- async init(): Promise<{ mode: 'mongodb' | 'local-file' }> {
-  const mongoUri = process.env.MONGODB_URI?.trim();
-  const isVercel = process.env.VERCEL === '1';
-
-  if (isVercel && !mongoUri) {
-    throw new Error('MONGODB_URI is required on Vercel. Configure it in Vercel Environment Variables.');
-  }
-
-  if (mongoUri) {
-    try {
-      await mongoose.connect(mongoUri, { serverSelectionTimeoutMS: 10000 });
-      this.useMongo = true;
-      await this.seedMongoIfEmpty();
-      console.log('Hibir Travel connected to MongoDB successfully.');
-      return { mode: 'mongodb' };
-    } catch (err) {
-      this.useMongo = false;
-
-      if (isVercel) {
-        throw new Error(
-          `MongoDB connection failed on Vercel: ${err instanceof Error ? err.message : String(err)}`
-        );
+  async init(): Promise<{ mode: 'mongodb' | 'local-file' }> {
+    const mongoUri = process.env.MONGODB_URI?.trim();
+    if (mongoUri) {
+      try {
+        await mongoose.connect(mongoUri, { serverSelectionTimeoutMS: 4000 });
+        this.useMongo = true;
+        await this.seedMongoIfEmpty();
+        return { mode: 'mongodb' };
+      } catch (err) {
+        console.warn('MongoDB connection unavailable, switching to persistent local store:', err instanceof Error ? err.message : err);
       }
-
-      console.warn(
-        'MongoDB connection unavailable, switching to local-file:',
-        err instanceof Error ? err.message : err
-      );
     }
-  }
 
-  this.useMongo = false;
-  this.ensureLocalStore();
-  return { mode: 'local-file' };
-}
+    this.useMongo = false;
+    this.ensureLocalStore();
+    return { mode: 'local-file' };
+  }
 
   private ensureLocalStore(): ErpDatabaseState {
     if (this.cache) return this.cache;

@@ -18,9 +18,9 @@ import {
 } from 'lucide-react';
 import { PORTAL_IMAGES } from '../../data/portalCatalog';
 import {
+  createSampleCustomerUser,
   getRememberedCustomerEmail,
-  persistCustomerSession,
-  portalPost,
+  persistDemoCustomer,
 } from '../../lib/api';
 import { ThemeSelector } from '../ui/ThemeSelector';
 import type { PortalCustomerUser } from '../../types/erp';
@@ -90,97 +90,39 @@ export default function LoginPage({
     setShowPassword(false);
   };
 
-  const validateForm = (): boolean => {
-    const errors: FieldErrors = {};
-    const trimmedEmail = email.trim();
-    const isDemoAdminLogin = mode === 'login' && trimmedEmail.toLowerCase() === 'admin';
-
-    if (mode === 'login') {
-      if (!trimmedEmail || (!isDemoAdminLogin && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmedEmail))) {
-        errors.email = 'Please enter "admin" or a valid email address.';
-      }
-    } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmedEmail)) {
-      errors.email = 'Please enter a valid email address.';
-    }
-
-    if (mode === 'login' || mode === 'register') {
-      if (password.length < 4) {
-        errors.password = 'Password must be at least 4 characters long.';
-      }
-    }
-
-    if (mode === 'register') {
-      if (fullName.trim().length < 2) {
-        errors.fullName = 'Please enter your full name.';
-      }
-      const digits = phone.replace(/\D/g, '');
-      if (digits.length < 7) {
-        errors.phone = 'Please enter a valid phone number.';
-      }
-    }
-
-    setFieldErrors(errors);
-    return Object.keys(errors).length === 0;
-  };
-
-  const handleSubmit = async (e: FormEvent) => {
+  const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
     setError('');
     setSuccessMessage('');
+    setFieldErrors({});
 
-    if (!validateForm()) {
+    if (mode === 'forgot') {
+      const targetEmail = email.trim() || 'admin@hibirethiopia.com';
+      setSuccessMessage(
+        `Sample demo mode: you can sign right in without a password reset (${targetEmail}).`
+      );
       return;
     }
 
     setSubmitting(true);
-    try {
-      if (mode === 'login') {
-        const res = await portalPost<{ token: string; user: PortalCustomerUser }>(
-          '/api/portal/login',
-          { email: email.trim(), password, rememberMe }
-        );
-        persistCustomerSession(res.token, rememberMe, email);
-        setSuccessMessage(`Welcome back, ${res.user.fullName}! Opening your travel bookings...`);
-        redirectTimerRef.current = window.setTimeout(() => {
-          onSuccess(res.user);
-        }, 550);
-      } else if (mode === 'register') {
-        const res = await portalPost<{ token: string; user: PortalCustomerUser }>(
-          '/api/portal/register',
-          {
-            fullName: fullName.trim(),
-            email: email.trim(),
-            phone: phone.trim(),
-            nationality: nationality.trim() || 'Ethiopia',
-            password,
-          }
-        );
-        persistCustomerSession(res.token, rememberMe, email);
-        setSuccessMessage('Your traveler account is ready! Redirecting to your portal...');
-        redirectTimerRef.current = window.setTimeout(() => {
-          onSuccess(res.user);
-        }, 550);
-      } else {
-        const supportRes = await portalPost<{ ok: boolean; ticketCode: string }>(
-          '/api/portal/support',
-          {
-            name: fullName.trim() || 'Traveler Account Recovery',
-            email: email.trim(),
-            topic: 'Booking Support',
-            message: `Password reset assistance requested for traveler account ${email.trim()}.`,
-          }
-        );
-        setSuccessMessage(
-          `Recovery request ${supportRes.ticketCode} submitted. Our Addis Ababa support team will follow up at ${email.trim()}.`
-        );
-      }
-    } catch (err) {
-      setError(
-        err instanceof Error ? err.message : 'Unable to complete your request. Please try again.'
-      );
-    } finally {
+    const sampleUser = createSampleCustomerUser({
+      fullName: mode === 'register' ? fullName : undefined,
+      email: email.trim() || 'admin',
+      phone: mode === 'register' ? phone : undefined,
+      nationality: mode === 'register' ? nationality : undefined,
+    });
+    persistDemoCustomer(sampleUser, rememberMe, email.trim() || 'admin');
+
+    setSuccessMessage(
+      mode === 'login'
+        ? `Welcome, ${sampleUser.fullName}! Opening Hibir Ethiopia Tours...`
+        : `Sample account ready for ${sampleUser.fullName}! Opening Hibir Ethiopia Tours...`
+    );
+
+    redirectTimerRef.current = window.setTimeout(() => {
       setSubmitting(false);
-    }
+      onSuccess(sampleUser);
+    }, 250);
   };
 
   return (
@@ -332,9 +274,9 @@ export default function LoginPage({
               {mode === 'login' && (
                 <div className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[#D4AF37]/40 bg-surface-alt px-3.5 py-2.5 text-xs">
                   <div className="text-ink-2">
-                    <span className="font-semibold text-ink">Demo Access:</span>{' '}
-                    Login <code className="rounded bg-surface px-1.5 py-0.5 font-mono font-semibold text-ink">admin</code>{' '}
-                    · Password <code className="rounded bg-surface px-1.5 py-0.5 font-mono font-semibold text-ink">admin</code>
+                    <span className="font-semibold text-ink">Sample Demo Login:</span>{' '}
+                    Click <span className="font-semibold text-ink">Sign In</span> directly or enter any name/email (e.g.{' '}
+                    <code className="rounded bg-surface px-1.5 py-0.5 font-mono font-semibold text-ink">admin</code>).
                   </div>
                   <button
                     type="button"
@@ -511,7 +453,7 @@ export default function LoginPage({
                         Password
                       </label>
                       {mode === 'register' && (
-                        <span className="text-[11px] text-muted">Minimum 4 characters (demo: admin)</span>
+                        <span className="text-[11px] text-muted">Optional in sample mode</span>
                       )}
                     </div>
                     <div className="relative">
@@ -527,7 +469,7 @@ export default function LoginPage({
                             setFieldErrors((prev) => ({ ...prev, password: undefined }));
                           }
                         }}
-                        placeholder={mode === 'login' ? 'admin (or your password)' : 'Create a password (min 4 chars)'}
+                        placeholder={mode === 'login' ? 'Any password or leave blank (demo)' : 'Enter any sample password'}
                         className={`w-full rounded-xl border bg-surface-alt py-3 pl-10 pr-11 text-sm text-ink transition-colors placeholder:text-subtle focus:outline-none focus:ring-2 ${
                           fieldErrors.password
                             ? 'border-bad-border focus:border-bad-border focus:ring-bad-border/20'

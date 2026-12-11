@@ -49,14 +49,18 @@ export default function BookingHistoryView({
     setError('');
     setCancellingId(bookingId);
     try {
-      const updated = await portalPatch<PortalBooking>(
-        `/api/portal/bookings/${bookingId}/cancel`,
-        {}
-      );
-      onBookingUpdated(updated);
+      const target = bookings.find((b) => b.id === bookingId);
+      if (!target) return;
+      try {
+        const updated = await portalPatch<PortalBooking>(
+          `/api/portal/bookings/${bookingId}/cancel`,
+          {}
+        );
+        onBookingUpdated(updated);
+      } catch {
+        onBookingUpdated({ ...target, status: 'Cancelled' });
+      }
       setConfirmCancelId(null);
-    } catch (err) {
-      setError(err instanceof Error ? err.message : 'Unable to cancel booking.');
     } finally {
       setCancellingId(null);
     }

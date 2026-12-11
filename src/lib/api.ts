@@ -91,6 +91,8 @@ export function formatEtb(amountEtb: number): string {
 
 const CUSTOMER_TOKEN_STORAGE_KEY = 'hibir_customer_token';
 const CUSTOMER_EMAIL_STORAGE_KEY = 'hibir_remembered_email';
+const DEMO_CUSTOMER_STORAGE_KEY = 'hibir_demo_customer';
+const DEMO_BOOKINGS_STORAGE_KEY = 'hibir_demo_bookings';
 
 let customerToken = '';
 
@@ -100,6 +102,133 @@ export function setCustomerToken(token: string): void {
 
 export function getCustomerToken(): string {
   return customerToken;
+}
+
+export function createSampleCustomerUser(params: {
+  fullName?: string;
+  email?: string;
+  phone?: string;
+  nationality?: string;
+}): {
+  id: string;
+  fullName: string;
+  email: string;
+  phone: string;
+  nationality: string;
+  createdAt: string;
+} {
+  const rawInput = (params.email || '').trim();
+  const cleanLower = rawInput.toLowerCase();
+  const resolvedEmail = !rawInput
+    ? 'admin@hibirethiopia.com'
+    : cleanLower.includes('@')
+      ? cleanLower
+      : `${cleanLower.replace(/[^a-z0-9._-]/g, '') || 'demo'}@hibirethiopia.com`;
+
+  let resolvedName = (params.fullName || '').trim();
+  if (!resolvedName) {
+    if (!rawInput || cleanLower === 'admin' || cleanLower === 'admin@hibirethiopia.com') {
+      resolvedName = 'Hibir Demo Traveler';
+    } else {
+      const localPart = resolvedEmail.split('@')[0] || 'Traveler';
+      resolvedName = localPart
+        .split(/[._-]+/)
+        .filter(Boolean)
+        .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
+        .join(' ');
+    }
+  }
+
+  return {
+    id: 'demo-traveler-1',
+    fullName: resolvedName || 'Hibir Demo Traveler',
+    email: resolvedEmail,
+    phone: (params.phone || '').trim() || '+251 11 557 4200',
+    nationality: (params.nationality || '').trim() || 'Ethiopia',
+    createdAt: new Date().toISOString().slice(0, 10),
+  };
+}
+
+export function persistDemoCustomer(
+  user: {
+    id: string;
+    fullName: string;
+    email: string;
+    phone: string;
+    nationality: string;
+    createdAt: string;
+  },
+  remember: boolean,
+  rememberedInput?: string
+): void {
+  customerToken = '';
+  try {
+    if (remember) {
+      window.localStorage.setItem(DEMO_CUSTOMER_STORAGE_KEY, JSON.stringify(user));
+      window.localStorage.setItem(
+        CUSTOMER_EMAIL_STORAGE_KEY,
+        (rememberedInput || user.email).trim()
+      );
+    } else {
+      window.localStorage.removeItem(DEMO_CUSTOMER_STORAGE_KEY);
+      window.localStorage.removeItem(CUSTOMER_EMAIL_STORAGE_KEY);
+    }
+    window.localStorage.removeItem(CUSTOMER_TOKEN_STORAGE_KEY);
+  } catch {
+    // Ignore storage quota or private browsing errors
+  }
+}
+
+export function getStoredDemoCustomer(): {
+  id: string;
+  fullName: string;
+  email: string;
+  phone: string;
+  nationality: string;
+  createdAt: string;
+} | null {
+  try {
+    const raw = window.localStorage.getItem(DEMO_CUSTOMER_STORAGE_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as {
+      id?: string;
+      fullName?: string;
+      email?: string;
+      phone?: string;
+      nationality?: string;
+      createdAt?: string;
+    };
+    if (!parsed || typeof parsed.email !== 'string') return null;
+    return {
+      id: parsed.id || 'demo-traveler-1',
+      fullName: parsed.fullName || 'Hibir Demo Traveler',
+      email: parsed.email,
+      phone: parsed.phone || '+251 11 557 4200',
+      nationality: parsed.nationality || 'Ethiopia',
+      createdAt: parsed.createdAt || new Date().toISOString().slice(0, 10),
+    };
+  } catch {
+    return null;
+  }
+}
+
+export function getStoredDemoBookings<T>(): T[] {
+  try {
+    const raw = window.localStorage.getItem(DEMO_BOOKINGS_STORAGE_KEY);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? (parsed as T[]) : [];
+  } catch {
+    return [];
+  }
+}
+
+export function saveStoredDemoBookings<T>(bookings: T[]): void {
+  try {
+    window.localStorage.setItem(DEMO_BOOKINGS_STORAGE_KEY, JSON.stringify(bookings));
+  } catch {
+    // Ignore storage quota errors
+  }
 }
 
 export function persistCustomerSession(token: string, remember: boolean, email?: string): void {
@@ -139,6 +268,7 @@ export function clearCustomerSession(): void {
   customerToken = '';
   try {
     window.localStorage.removeItem(CUSTOMER_TOKEN_STORAGE_KEY);
+    window.localStorage.removeItem(DEMO_CUSTOMER_STORAGE_KEY);
   } catch {
     // Ignore storage errors
   }

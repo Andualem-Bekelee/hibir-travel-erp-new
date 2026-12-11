@@ -1,4 +1,4 @@
-﻿import 'dotenv/config';
+import 'dotenv/config';
 import crypto from 'crypto';
 import express, { type NextFunction, type Request, type Response } from 'express';
 import fs from 'fs';
@@ -2308,7 +2308,7 @@ export async function createApp() {
         const discountFactor = quantity >= 4 ? 1 - Math.min(25, pkg.groupDiscountPct) / 100 : 1;
         totalEtb = Math.round(unitEtb * quantity * discountFactor);
         title = pkg.name;
-        subtitle = `${pkg.durationDays} Days Â· ${pkg.destinations.join(' â†’ ')}`;
+        subtitle = `${pkg.durationDays} Days · ${pkg.destinations.join(' → ')}`;
         unitLabel = quantity === 1 ? '1 Traveler' : `${quantity} Travelers`;
 
         const onlineReq: OnlineBookingRequest = {
@@ -2348,7 +2348,7 @@ export async function createApp() {
         const nightlyEtb = Math.round(hotel.standardRateUsd * USD_TO_ETB * multiplier);
         totalEtb = nightlyEtb * nights * roomsCount;
         title = hotel.name;
-        subtitle = `${hotel.city}, ${hotel.country} Â· ${roomType} Room (${roomsCount} room${roomsCount > 1 ? 's' : ''})`;
+        subtitle = `${hotel.city}, ${hotel.country} · ${roomType} Room (${roomsCount} room${roomsCount > 1 ? 's' : ''})`;
         unitLabel = `${nights} Night${nights > 1 ? 's' : ''}`;
       } else if (serviceType === 'flight') {
         const schedule = PORTAL_FLIGHTS_CATALOG.find((f) => f.id === itemId);
@@ -2359,8 +2359,8 @@ export async function createApp() {
         const cabin = asString(body.cabinClass, 'Economy') === 'Business' ? 'Business' : 'Economy';
         const fareEtb = cabin === 'Business' ? schedule.businessEtb : schedule.economyEtb;
         totalEtb = fareEtb * quantity;
-        title = `${schedule.airline} ${schedule.flightNumber} Â· ${schedule.origin} â†’ ${schedule.destination}`;
-        subtitle = `${cabin} Class Â· Departs ${schedule.departureTime} (${schedule.duration})`;
+        title = `${schedule.airline} ${schedule.flightNumber} · ${schedule.origin} → ${schedule.destination}`;
+        subtitle = `${cabin} Class · Departs ${schedule.departureTime} (${schedule.duration})`;
         unitLabel = quantity === 1 ? '1 Passenger' : `${quantity} Passengers`;
       } else {
         const vehicle = await db.getById('vehicles', itemId);
@@ -2371,7 +2371,7 @@ export async function createApp() {
         const dailyEtb = VEHICLE_DAILY_ETB[vehicle.vehicleType] ?? 18000;
         totalEtb = dailyEtb * quantity;
         title = `${vehicle.model} (${vehicle.vehicleType})`;
-        subtitle = `Chauffeur-driven Â· Up to ${vehicle.capacity} passengers`;
+        subtitle = `Chauffeur-driven · Up to ${vehicle.capacity} passengers`;
         unitLabel = quantity === 1 ? '1 Day' : `${quantity} Days`;
       }
 
@@ -2470,7 +2470,7 @@ export async function createApp() {
     }
   });
 
-  // 12. Foreign Branch Portal APIs (áˆ‚á‰¥áˆ­ áŠ¢á‰µá‹®áŒµá‹« áŒ‰á‹žá‹Žá‰½)
+  // 12. Foreign Branch Portal APIs (ሂብር ኢትዮጵያ ጉዞዎች)
   app.post('/api/foreign-branch/session', async (req, res, next) => {
     try {
       const body = asRecord(req.body);
@@ -2565,7 +2565,7 @@ export async function createApp() {
             id: makeId('comm'),
             date: new Date().toISOString().slice(0, 16).replace('T', ' '),
             channel: 'In-Person',
-            summary: `Registered at áˆ‚á‰¥áˆ­ áŠ¢á‰µá‹®áŒµá‹« áŒ‰á‹žá‹Žá‰½ Foreign Branch (${nationality}).`,
+            summary: `Registered at ሂብር ኢትዮጵያ ጉዞዎች Foreign Branch (${nationality}).`,
             author: branchName,
           },
         ],
@@ -2677,7 +2677,7 @@ export async function createApp() {
             branchCode: branch.code,
             branchName: branch.name,
             dispatchType: 'Individual',
-            groupName: `Individual Traveler Â· ${cust.fullName}`,
+            groupName: `Individual Traveler · ${cust.fullName}`,
             leaderName: cust.fullName,
             travelerCount: 1,
             customers: [toSnapshot(cust)],
@@ -2798,12 +2798,7 @@ export async function createApp() {
     res.status(500).json({ error: 'Internal server error processing request.' });
   });
 
-   return app;
-}
-
-async function startServer() {
-  const app = await createApp();
-
+  // Frontend serving: Vite dev middleware in dev, static dist in production
   if (process.env.NODE_ENV === 'production' && fs.existsSync(DIST_DIR)) {
     app.use(express.static(DIST_DIR));
     app.get('*', (_req, res) => {
@@ -2818,6 +2813,11 @@ async function startServer() {
     app.use(vite.middlewares);
   }
 
+  return app;
+}
+
+async function startServer() {
+  const app = await createApp();
   app.listen(PORT, '0.0.0.0', () => {
     console.log(`Hibir Travel ERP running at http://localhost:${PORT}`);
   });
@@ -2829,5 +2829,3 @@ if (process.env.VERCEL !== '1') {
     process.exit(1);
   });
 }
-
-
